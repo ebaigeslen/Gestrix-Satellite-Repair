@@ -1,0 +1,2018 @@
+{
+  "problem_S1_Sparse.pddl": [
+    {
+      "predicate": "(visible T_PROC_015 s34)",
+      "source_window_idx": 25,
+      "elevation": 10.67
+    },
+    {
+      "predicate": "(visible T_PROC_015 s35)",
+      "source_window_idx": 30,
+      "elevation": 11.77
+    },
+    {
+      "predicate": "(visible T_PROC_015 s36)",
+      "source_window_idx": 35,
+      "elevation": 12.69
+    },
+    {
+      "predicate": "(visible T_PROC_015 s37)",
+      "source_window_idx": 40,
+      "elevation": 13.38
+    },
+    {
+      "predicate": "(visible T_PROC_015 s38)",
+      "source_window_idx": 45,
+      "elevation": 13.77
+    },
+    {
+      "predicate": "(visible T_PROC_015 s39)",
+      "source_window_idx": 52,
+      "elevation": 13.86
+    },
+    {
+      "predicate": "(visible T_PROC_015 s40)",
+      "source_window_idx": 60,
+      "elevation": 13.63
+    },
+    {
+      "predicate": "(visible T_PROC_015 s41)",
+      "source_window_idx": 69,
+      "elevation": 13.1
+    },
+    {
+      "predicate": "(visible T_PROC_015 s42)",
+      "source_window_idx": 77,
+      "elevation": 12.3
+    },
+    {
+      "predicate": "(visible T_PROC_015 s43)",
+      "source_window_idx": 85,
+      "elevation": 11.28
+    },
+    {
+      "predicate": "(visible T_PROC_015 s44)",
+      "source_window_idx": 93,
+      "elevation": 10.09
+    }
+  ],
+  "problem_S2_Dense.pddl": [
+    {
+      "predicate": "(visible T_PROC_048 s26)",
+      "source_window_idx": 2,
+      "elevation": 11.5
+    },
+    {
+      "predicate": "(visible T_PROC_048 s27)",
+      "source_window_idx": 4,
+      "elevation": 14.17
+    },
+    {
+      "predicate": "(visible T_PROC_048 s28)",
+      "source_window_idx": 6,
+      "elevation": 17.09
+    },
+    {
+      "predicate": "(visible T_PROC_048 s29)",
+      "source_window_idx": 8,
+      "elevation": 20.29
+    },
+    {
+      "predicate": "(visible T_PROC_050 s29)",
+      "source_window_idx": 9,
+      "elevation": 11.25
+    },
+    {
+      "predicate": "(visible T_PROC_048 s30)",
+      "source_window_idx": 11,
+      "elevation": 23.77
+    },
+    {
+      "predicate": "(visible T_PROC_050 s30)",
+      "source_window_idx": 12,
+      "elevation": 13.93
+    },
+    {
+      "predicate": "(visible T_PROC_048 s31)",
+      "source_window_idx": 14,
+      "elevation": 27.46
+    },
+    {
+      "predicate": "(visible T_PROC_050 s31)",
+      "source_window_idx": 15,
+      "elevation": 16.87
+    },
+    {
+      "predicate": "(visible T_PROC_048 s32)",
+      "source_window_idx": 17,
+      "elevation": 31.18
+    },
+    {
+      "predicate": "(visible T_PROC_050 s32)",
+      "source_window_idx": 18,
+      "elevation": 20.11
+    },
+    {
+      "predicate": "(visible T_PROC_048 s33)",
+      "source_window_idx": 21,
+      "elevation": 34.57
+    },
+    {
+      "predicate": "(visible T_PROC_050 s33)",
+      "source_window_idx": 22,
+      "elevation": 23.66
+    },
+    {
+      "predicate": "(visible T_PROC_015 s34)",
+      "source_window_idx": 25,
+      "elevation": 10.67
+    },
+    {
+      "predicate": "(visible T_PROC_048 s34)",
+      "source_window_idx": 26,
+      "elevation": 37.07
+    },
+    {
+      "predicate": "(visible T_PROC_050 s34)",
+      "source_window_idx": 27,
+      "elevation": 27.48
+    },
+    {
+      "predicate": "(visible T_PROC_015 s35)",
+      "source_window_idx": 30,
+      "elevation": 11.77
+    },
+    {
+      "predicate": "(visible T_PROC_048 s35)",
+      "source_window_idx": 31,
+      "elevation": 38.08
+    },
+    {
+      "predicate": "(visible T_PROC_050 s35)",
+      "source_window_idx": 32,
+      "elevation": 31.42
+    },
+    {
+      "predicate": "(visible T_PROC_015 s36)",
+      "source_window_idx": 35,
+      "elevation": 12.69
+    },
+    {
+      "predicate": "(visible T_PROC_048 s36)",
+      "source_window_idx": 36,
+      "elevation": 37.29
+    },
+    {
+      "predicate": "(visible T_PROC_050 s36)",
+      "source_window_idx": 37,
+      "elevation": 35.14
+    },
+    {
+      "predicate": "(visible T_PROC_015 s37)",
+      "source_window_idx": 40,
+      "elevation": 13.38
+    },
+    {
+      "predicate": "(visible T_PROC_048 s37)",
+      "source_window_idx": 41,
+      "elevation": 34.93
+    },
+    {
+      "predicate": "(visible T_PROC_050 s37)",
+      "source_window_idx": 42,
+      "elevation": 38.05
+    },
+    {
+      "predicate": "(visible T_PROC_015 s38)",
+      "source_window_idx": 45,
+      "elevation": 13.77
+    },
+    {
+      "predicate": "(visible T_PROC_030 s38)",
+      "source_window_idx": 46,
+      "elevation": 10.32
+    },
+    {
+      "predicate": "(visible T_PROC_048 s38)",
+      "source_window_idx": 47,
+      "elevation": 31.6
+    },
+    {
+      "predicate": "(visible T_PROC_050 s38)",
+      "source_window_idx": 48,
+      "elevation": 39.46
+    },
+    {
+      "predicate": "(visible T_PROC_015 s39)",
+      "source_window_idx": 52,
+      "elevation": 13.86
+    },
+    {
+      "predicate": "(visible T_PROC_026 s39)",
+      "source_window_idx": 53,
+      "elevation": 10.93
+    },
+    {
+      "predicate": "(visible T_PROC_030 s39)",
+      "source_window_idx": 54,
+      "elevation": 11.18
+    },
+    {
+      "predicate": "(visible T_PROC_048 s39)",
+      "source_window_idx": 55,
+      "elevation": 27.87
+    },
+    {
+      "predicate": "(visible T_PROC_050 s39)",
+      "source_window_idx": 56,
+      "elevation": 38.93
+    },
+    {
+      "predicate": "(visible T_PROC_015 s40)",
+      "source_window_idx": 60,
+      "elevation": 13.63
+    },
+    {
+      "predicate": "(visible T_PROC_026 s40)",
+      "source_window_idx": 61,
+      "elevation": 11.9
+    },
+    {
+      "predicate": "(visible T_PROC_030 s40)",
+      "source_window_idx": 62,
+      "elevation": 11.82
+    },
+    {
+      "predicate": "(visible T_PROC_048 s40)",
+      "source_window_idx": 63,
+      "elevation": 24.14
+    },
+    {
+      "predicate": "(visible T_PROC_050 s40)",
+      "source_window_idx": 64,
+      "elevation": 36.62
+    },
+    {
+      "predicate": "(visible T_PROC_015 s41)",
+      "source_window_idx": 69,
+      "elevation": 13.1
+    },
+    {
+      "predicate": "(visible T_PROC_026 s41)",
+      "source_window_idx": 70,
+      "elevation": 12.64
+    },
+    {
+      "predicate": "(visible T_PROC_030 s41)",
+      "source_window_idx": 71,
+      "elevation": 12.18
+    },
+    {
+      "predicate": "(visible T_PROC_048 s41)",
+      "source_window_idx": 72,
+      "elevation": 20.6
+    },
+    {
+      "predicate": "(visible T_PROC_050 s41)",
+      "source_window_idx": 73,
+      "elevation": 33.16
+    },
+    {
+      "predicate": "(visible T_PROC_015 s42)",
+      "source_window_idx": 77,
+      "elevation": 12.3
+    },
+    {
+      "predicate": "(visible T_PROC_026 s42)",
+      "source_window_idx": 78,
+      "elevation": 13.13
+    },
+    {
+      "predicate": "(visible T_PROC_030 s42)",
+      "source_window_idx": 79,
+      "elevation": 12.25
+    },
+    {
+      "predicate": "(visible T_PROC_048 s42)",
+      "source_window_idx": 80,
+      "elevation": 17.34
+    },
+    {
+      "predicate": "(visible T_PROC_050 s42)",
+      "source_window_idx": 81,
+      "elevation": 29.24
+    },
+    {
+      "predicate": "(visible T_PROC_015 s43)",
+      "source_window_idx": 85,
+      "elevation": 11.28
+    },
+    {
+      "predicate": "(visible T_PROC_026 s43)",
+      "source_window_idx": 86,
+      "elevation": 13.33
+    },
+    {
+      "predicate": "(visible T_PROC_030 s43)",
+      "source_window_idx": 87,
+      "elevation": 12.02
+    },
+    {
+      "predicate": "(visible T_PROC_048 s43)",
+      "source_window_idx": 88,
+      "elevation": 14.37
+    },
+    {
+      "predicate": "(visible T_PROC_050 s43)",
+      "source_window_idx": 89,
+      "elevation": 25.31
+    },
+    {
+      "predicate": "(visible T_PROC_015 s44)",
+      "source_window_idx": 93,
+      "elevation": 10.09
+    },
+    {
+      "predicate": "(visible T_PROC_026 s44)",
+      "source_window_idx": 94,
+      "elevation": 13.21
+    },
+    {
+      "predicate": "(visible T_PROC_030 s44)",
+      "source_window_idx": 95,
+      "elevation": 11.51
+    },
+    {
+      "predicate": "(visible T_PROC_048 s44)",
+      "source_window_idx": 96,
+      "elevation": 11.65
+    },
+    {
+      "predicate": "(visible T_PROC_050 s44)",
+      "source_window_idx": 97,
+      "elevation": 21.59
+    },
+    {
+      "predicate": "(visible T_PROC_026 s45)",
+      "source_window_idx": 101,
+      "elevation": 12.8
+    },
+    {
+      "predicate": "(visible T_PROC_030 s45)",
+      "source_window_idx": 102,
+      "elevation": 10.75
+    },
+    {
+      "predicate": "(visible T_PROC_050 s45)",
+      "source_window_idx": 103,
+      "elevation": 18.19
+    },
+    {
+      "predicate": "(visible T_PROC_026 s46)",
+      "source_window_idx": 107,
+      "elevation": 12.11
+    },
+    {
+      "predicate": "(visible T_PROC_050 s46)",
+      "source_window_idx": 108,
+      "elevation": 15.09
+    },
+    {
+      "predicate": "(visible T_PROC_026 s47)",
+      "source_window_idx": 113,
+      "elevation": 11.19
+    },
+    {
+      "predicate": "(visible T_PROC_050 s47)",
+      "source_window_idx": 114,
+      "elevation": 12.28
+    },
+    {
+      "predicate": "(visible T_PROC_026 s48)",
+      "source_window_idx": 119,
+      "elevation": 10.09
+    },
+    {
+      "predicate": "(visible T_PROC_041 s51)",
+      "source_window_idx": 130,
+      "elevation": 10.31
+    },
+    {
+      "predicate": "(visible T_PROC_041 s52)",
+      "source_window_idx": 134,
+      "elevation": 12.33
+    },
+    {
+      "predicate": "(visible T_PROC_041 s53)",
+      "source_window_idx": 138,
+      "elevation": 14.38
+    },
+    {
+      "predicate": "(visible T_PROC_041 s54)",
+      "source_window_idx": 142,
+      "elevation": 16.39
+    },
+    {
+      "predicate": "(visible T_PROC_041 s55)",
+      "source_window_idx": 145,
+      "elevation": 18.27
+    },
+    {
+      "predicate": "(visible T_PROC_041 s56)",
+      "source_window_idx": 148,
+      "elevation": 19.92
+    },
+    {
+      "predicate": "(visible T_PROC_041 s57)",
+      "source_window_idx": 151,
+      "elevation": 21.19
+    },
+    {
+      "predicate": "(visible T_PROC_041 s58)",
+      "source_window_idx": 153,
+      "elevation": 21.95
+    },
+    {
+      "predicate": "(visible T_PROC_041 s59)",
+      "source_window_idx": 155,
+      "elevation": 22.09
+    },
+    {
+      "predicate": "(visible T_PROC_041 s60)",
+      "source_window_idx": 157,
+      "elevation": 21.61
+    },
+    {
+      "predicate": "(visible T_PROC_041 s61)",
+      "source_window_idx": 159,
+      "elevation": 20.56
+    },
+    {
+      "predicate": "(visible T_PROC_041 s62)",
+      "source_window_idx": 161,
+      "elevation": 19.06
+    },
+    {
+      "predicate": "(visible T_PROC_041 s63)",
+      "source_window_idx": 163,
+      "elevation": 17.27
+    },
+    {
+      "predicate": "(visible T_PROC_041 s64)",
+      "source_window_idx": 165,
+      "elevation": 15.3
+    },
+    {
+      "predicate": "(visible T_PROC_041 s65)",
+      "source_window_idx": 167,
+      "elevation": 13.26
+    },
+    {
+      "predicate": "(visible T_PROC_041 s66)",
+      "source_window_idx": 169,
+      "elevation": 11.22
+    },
+    {
+      "predicate": "(visible T_PROC_032 s72)",
+      "source_window_idx": 173,
+      "elevation": 10.52
+    },
+    {
+      "predicate": "(visible T_PROC_032 s73)",
+      "source_window_idx": 175,
+      "elevation": 12.78
+    },
+    {
+      "predicate": "(visible T_PROC_032 s74)",
+      "source_window_idx": 177,
+      "elevation": 15.15
+    },
+    {
+      "predicate": "(visible T_PROC_032 s75)",
+      "source_window_idx": 179,
+      "elevation": 17.59
+    },
+    {
+      "predicate": "(visible T_PROC_036 s75)",
+      "source_window_idx": 180,
+      "elevation": 11.14
+    },
+    {
+      "predicate": "(visible T_PROC_032 s76)",
+      "source_window_idx": 182,
+      "elevation": 20.03
+    },
+    {
+      "predicate": "(visible T_PROC_036 s76)",
+      "source_window_idx": 183,
+      "elevation": 13.59
+    },
+    {
+      "predicate": "(visible T_PROC_032 s77)",
+      "source_window_idx": 185,
+      "elevation": 22.35
+    },
+    {
+      "predicate": "(visible T_PROC_036 s77)",
+      "source_window_idx": 186,
+      "elevation": 16.2
+    },
+    {
+      "predicate": "(visible T_PROC_032 s78)",
+      "source_window_idx": 188,
+      "elevation": 24.37
+    },
+    {
+      "predicate": "(visible T_PROC_036 s78)",
+      "source_window_idx": 189,
+      "elevation": 18.95
+    },
+    {
+      "predicate": "(visible T_PROC_032 s79)",
+      "source_window_idx": 191,
+      "elevation": 25.88
+    },
+    {
+      "predicate": "(visible T_PROC_036 s79)",
+      "source_window_idx": 192,
+      "elevation": 21.79
+    },
+    {
+      "predicate": "(visible T_PROC_032 s80)",
+      "source_window_idx": 194,
+      "elevation": 26.66
+    },
+    {
+      "predicate": "(visible T_PROC_036 s80)",
+      "source_window_idx": 195,
+      "elevation": 24.59
+    },
+    {
+      "predicate": "(visible T_PROC_040 s80)",
+      "source_window_idx": 196,
+      "elevation": 11.08
+    },
+    {
+      "predicate": "(visible T_PROC_032 s81)",
+      "source_window_idx": 198,
+      "elevation": 26.6
+    },
+    {
+      "predicate": "(visible T_PROC_036 s81)",
+      "source_window_idx": 199,
+      "elevation": 27.16
+    },
+    {
+      "predicate": "(visible T_PROC_040 s81)",
+      "source_window_idx": 200,
+      "elevation": 12.62
+    },
+    {
+      "predicate": "(visible T_PROC_032 s82)",
+      "source_window_idx": 203,
+      "elevation": 25.69
+    },
+    {
+      "predicate": "(visible T_PROC_036 s82)",
+      "source_window_idx": 204,
+      "elevation": 29.19
+    },
+    {
+      "predicate": "(visible T_PROC_040 s82)",
+      "source_window_idx": 205,
+      "elevation": 14.02
+    },
+    {
+      "predicate": "(visible T_PROC_032 s83)",
+      "source_window_idx": 208,
+      "elevation": 24.09
+    },
+    {
+      "predicate": "(visible T_PROC_036 s83)",
+      "source_window_idx": 209,
+      "elevation": 30.38
+    },
+    {
+      "predicate": "(visible T_PROC_040 s83)",
+      "source_window_idx": 210,
+      "elevation": 15.19
+    },
+    {
+      "predicate": "(visible T_PROC_032 s84)",
+      "source_window_idx": 213,
+      "elevation": 22.03
+    },
+    {
+      "predicate": "(visible T_PROC_036 s84)",
+      "source_window_idx": 214,
+      "elevation": 30.49
+    },
+    {
+      "predicate": "(visible T_PROC_040 s84)",
+      "source_window_idx": 215,
+      "elevation": 16.07
+    },
+    {
+      "predicate": "(visible T_PROC_032 s85)",
+      "source_window_idx": 218,
+      "elevation": 19.7
+    },
+    {
+      "predicate": "(visible T_PROC_036 s85)",
+      "source_window_idx": 219,
+      "elevation": 29.5
+    },
+    {
+      "predicate": "(visible T_PROC_040 s85)",
+      "source_window_idx": 220,
+      "elevation": 16.58
+    },
+    {
+      "predicate": "(visible T_PROC_032 s86)",
+      "source_window_idx": 223,
+      "elevation": 17.27
+    },
+    {
+      "predicate": "(visible T_PROC_036 s86)",
+      "source_window_idx": 224,
+      "elevation": 27.62
+    },
+    {
+      "predicate": "(visible T_PROC_040 s86)",
+      "source_window_idx": 225,
+      "elevation": 16.68
+    },
+    {
+      "predicate": "(visible T_PROC_032 s87)",
+      "source_window_idx": 228,
+      "elevation": 14.86
+    },
+    {
+      "predicate": "(visible T_PROC_036 s87)",
+      "source_window_idx": 229,
+      "elevation": 25.15
+    },
+    {
+      "predicate": "(visible T_PROC_040 s87)",
+      "source_window_idx": 230,
+      "elevation": 16.36
+    },
+    {
+      "predicate": "(visible T_PROC_032 s88)",
+      "source_window_idx": 233,
+      "elevation": 12.53
+    },
+    {
+      "predicate": "(visible T_PROC_036 s88)",
+      "source_window_idx": 234,
+      "elevation": 22.39
+    },
+    {
+      "predicate": "(visible T_PROC_040 s88)",
+      "source_window_idx": 235,
+      "elevation": 15.64
+    },
+    {
+      "predicate": "(visible T_PROC_032 s89)",
+      "source_window_idx": 238,
+      "elevation": 10.3
+    },
+    {
+      "predicate": "(visible T_PROC_036 s89)",
+      "source_window_idx": 239,
+      "elevation": 19.58
+    },
+    {
+      "predicate": "(visible T_PROC_040 s89)",
+      "source_window_idx": 240,
+      "elevation": 14.59
+    },
+    {
+      "predicate": "(visible T_PROC_036 s90)",
+      "source_window_idx": 243,
+      "elevation": 16.82
+    },
+    {
+      "predicate": "(visible T_PROC_040 s90)",
+      "source_window_idx": 244,
+      "elevation": 13.29
+    },
+    {
+      "predicate": "(visible T_PROC_036 s91)",
+      "source_window_idx": 246,
+      "elevation": 14.21
+    },
+    {
+      "predicate": "(visible T_PROC_040 s91)",
+      "source_window_idx": 247,
+      "elevation": 11.81
+    },
+    {
+      "predicate": "(visible T_PROC_036 s92)",
+      "source_window_idx": 249,
+      "elevation": 11.75
+    },
+    {
+      "predicate": "(visible T_PROC_040 s92)",
+      "source_window_idx": 250,
+      "elevation": 10.23
+    }
+  ],
+  "problem_S3_Constrained.pddl": [
+    {
+      "predicate": "(visible T_PROC_080 s24)",
+      "source_window_idx": 0,
+      "elevation": 11.78
+    },
+    {
+      "predicate": "(visible T_PROC_080 s25)",
+      "source_window_idx": 1,
+      "elevation": 14.18
+    },
+    {
+      "predicate": "(visible T_PROC_048 s26)",
+      "source_window_idx": 2,
+      "elevation": 11.5
+    },
+    {
+      "predicate": "(visible T_PROC_080 s26)",
+      "source_window_idx": 3,
+      "elevation": 16.69
+    },
+    {
+      "predicate": "(visible T_PROC_048 s27)",
+      "source_window_idx": 4,
+      "elevation": 14.17
+    },
+    {
+      "predicate": "(visible T_PROC_080 s27)",
+      "source_window_idx": 5,
+      "elevation": 19.29
+    },
+    {
+      "predicate": "(visible T_PROC_048 s28)",
+      "source_window_idx": 6,
+      "elevation": 17.09
+    },
+    {
+      "predicate": "(visible T_PROC_080 s28)",
+      "source_window_idx": 7,
+      "elevation": 21.88
+    },
+    {
+      "predicate": "(visible T_PROC_048 s29)",
+      "source_window_idx": 8,
+      "elevation": 20.29
+    },
+    {
+      "predicate": "(visible T_PROC_050 s29)",
+      "source_window_idx": 9,
+      "elevation": 11.25
+    },
+    {
+      "predicate": "(visible T_PROC_080 s29)",
+      "source_window_idx": 10,
+      "elevation": 24.31
+    },
+    {
+      "predicate": "(visible T_PROC_048 s30)",
+      "source_window_idx": 11,
+      "elevation": 23.77
+    },
+    {
+      "predicate": "(visible T_PROC_050 s30)",
+      "source_window_idx": 12,
+      "elevation": 13.93
+    },
+    {
+      "predicate": "(visible T_PROC_080 s30)",
+      "source_window_idx": 13,
+      "elevation": 26.38
+    },
+    {
+      "predicate": "(visible T_PROC_048 s31)",
+      "source_window_idx": 14,
+      "elevation": 27.46
+    },
+    {
+      "predicate": "(visible T_PROC_050 s31)",
+      "source_window_idx": 15,
+      "elevation": 16.87
+    },
+    {
+      "predicate": "(visible T_PROC_080 s31)",
+      "source_window_idx": 16,
+      "elevation": 27.82
+    },
+    {
+      "predicate": "(visible T_PROC_048 s32)",
+      "source_window_idx": 17,
+      "elevation": 31.18
+    },
+    {
+      "predicate": "(visible T_PROC_050 s32)",
+      "source_window_idx": 18,
+      "elevation": 20.11
+    },
+    {
+      "predicate": "(visible T_PROC_072 s32)",
+      "source_window_idx": 19,
+      "elevation": 10.88
+    },
+    {
+      "predicate": "(visible T_PROC_080 s32)",
+      "source_window_idx": 20,
+      "elevation": 28.4
+    },
+    {
+      "predicate": "(visible T_PROC_048 s33)",
+      "source_window_idx": 21,
+      "elevation": 34.57
+    },
+    {
+      "predicate": "(visible T_PROC_050 s33)",
+      "source_window_idx": 22,
+      "elevation": 23.66
+    },
+    {
+      "predicate": "(visible T_PROC_072 s33)",
+      "source_window_idx": 23,
+      "elevation": 13.05
+    },
+    {
+      "predicate": "(visible T_PROC_080 s33)",
+      "source_window_idx": 24,
+      "elevation": 28.01
+    },
+    {
+      "predicate": "(visible T_PROC_015 s34)",
+      "source_window_idx": 25,
+      "elevation": 10.67
+    },
+    {
+      "predicate": "(visible T_PROC_048 s34)",
+      "source_window_idx": 26,
+      "elevation": 37.07
+    },
+    {
+      "predicate": "(visible T_PROC_050 s34)",
+      "source_window_idx": 27,
+      "elevation": 27.48
+    },
+    {
+      "predicate": "(visible T_PROC_072 s34)",
+      "source_window_idx": 28,
+      "elevation": 15.28
+    },
+    {
+      "predicate": "(visible T_PROC_080 s34)",
+      "source_window_idx": 29,
+      "elevation": 26.72
+    },
+    {
+      "predicate": "(visible T_PROC_015 s35)",
+      "source_window_idx": 30,
+      "elevation": 11.77
+    },
+    {
+      "predicate": "(visible T_PROC_048 s35)",
+      "source_window_idx": 31,
+      "elevation": 38.08
+    },
+    {
+      "predicate": "(visible T_PROC_050 s35)",
+      "source_window_idx": 32,
+      "elevation": 31.42
+    },
+    {
+      "predicate": "(visible T_PROC_072 s35)",
+      "source_window_idx": 33,
+      "elevation": 17.51
+    },
+    {
+      "predicate": "(visible T_PROC_080 s35)",
+      "source_window_idx": 34,
+      "elevation": 24.74
+    },
+    {
+      "predicate": "(visible T_PROC_015 s36)",
+      "source_window_idx": 35,
+      "elevation": 12.69
+    },
+    {
+      "predicate": "(visible T_PROC_048 s36)",
+      "source_window_idx": 36,
+      "elevation": 37.29
+    },
+    {
+      "predicate": "(visible T_PROC_050 s36)",
+      "source_window_idx": 37,
+      "elevation": 35.14
+    },
+    {
+      "predicate": "(visible T_PROC_072 s36)",
+      "source_window_idx": 38,
+      "elevation": 19.66
+    },
+    {
+      "predicate": "(visible T_PROC_080 s36)",
+      "source_window_idx": 39,
+      "elevation": 22.35
+    },
+    {
+      "predicate": "(visible T_PROC_015 s37)",
+      "source_window_idx": 40,
+      "elevation": 13.38
+    },
+    {
+      "predicate": "(visible T_PROC_048 s37)",
+      "source_window_idx": 41,
+      "elevation": 34.93
+    },
+    {
+      "predicate": "(visible T_PROC_050 s37)",
+      "source_window_idx": 42,
+      "elevation": 38.05
+    },
+    {
+      "predicate": "(visible T_PROC_072 s37)",
+      "source_window_idx": 43,
+      "elevation": 21.61
+    },
+    {
+      "predicate": "(visible T_PROC_080 s37)",
+      "source_window_idx": 44,
+      "elevation": 19.76
+    },
+    {
+      "predicate": "(visible T_PROC_015 s38)",
+      "source_window_idx": 45,
+      "elevation": 13.77
+    },
+    {
+      "predicate": "(visible T_PROC_030 s38)",
+      "source_window_idx": 46,
+      "elevation": 10.32
+    },
+    {
+      "predicate": "(visible T_PROC_048 s38)",
+      "source_window_idx": 47,
+      "elevation": 31.6
+    },
+    {
+      "predicate": "(visible T_PROC_050 s38)",
+      "source_window_idx": 48,
+      "elevation": 39.46
+    },
+    {
+      "predicate": "(visible T_PROC_061 s38)",
+      "source_window_idx": 49,
+      "elevation": 11.79
+    },
+    {
+      "predicate": "(visible T_PROC_072 s38)",
+      "source_window_idx": 50,
+      "elevation": 23.17
+    },
+    {
+      "predicate": "(visible T_PROC_080 s38)",
+      "source_window_idx": 51,
+      "elevation": 17.14
+    },
+    {
+      "predicate": "(visible T_PROC_015 s39)",
+      "source_window_idx": 52,
+      "elevation": 13.86
+    },
+    {
+      "predicate": "(visible T_PROC_026 s39)",
+      "source_window_idx": 53,
+      "elevation": 10.93
+    },
+    {
+      "predicate": "(visible T_PROC_030 s39)",
+      "source_window_idx": 54,
+      "elevation": 11.18
+    },
+    {
+      "predicate": "(visible T_PROC_048 s39)",
+      "source_window_idx": 55,
+      "elevation": 27.87
+    },
+    {
+      "predicate": "(visible T_PROC_050 s39)",
+      "source_window_idx": 56,
+      "elevation": 38.93
+    },
+    {
+      "predicate": "(visible T_PROC_061 s39)",
+      "source_window_idx": 57,
+      "elevation": 13.97
+    },
+    {
+      "predicate": "(visible T_PROC_072 s39)",
+      "source_window_idx": 58,
+      "elevation": 24.18
+    },
+    {
+      "predicate": "(visible T_PROC_080 s39)",
+      "source_window_idx": 59,
+      "elevation": 14.58
+    },
+    {
+      "predicate": "(visible T_PROC_015 s40)",
+      "source_window_idx": 60,
+      "elevation": 13.63
+    },
+    {
+      "predicate": "(visible T_PROC_026 s40)",
+      "source_window_idx": 61,
+      "elevation": 11.9
+    },
+    {
+      "predicate": "(visible T_PROC_030 s40)",
+      "source_window_idx": 62,
+      "elevation": 11.82
+    },
+    {
+      "predicate": "(visible T_PROC_048 s40)",
+      "source_window_idx": 63,
+      "elevation": 24.14
+    },
+    {
+      "predicate": "(visible T_PROC_050 s40)",
+      "source_window_idx": 64,
+      "elevation": 36.62
+    },
+    {
+      "predicate": "(visible T_PROC_061 s40)",
+      "source_window_idx": 65,
+      "elevation": 16.18
+    },
+    {
+      "predicate": "(visible T_PROC_072 s40)",
+      "source_window_idx": 66,
+      "elevation": 24.49
+    },
+    {
+      "predicate": "(visible T_PROC_080 s40)",
+      "source_window_idx": 67,
+      "elevation": 12.14
+    },
+    {
+      "predicate": "(visible T_PROC_086 s40)",
+      "source_window_idx": 68,
+      "elevation": 10.46
+    },
+    {
+      "predicate": "(visible T_PROC_015 s41)",
+      "source_window_idx": 69,
+      "elevation": 13.1
+    },
+    {
+      "predicate": "(visible T_PROC_026 s41)",
+      "source_window_idx": 70,
+      "elevation": 12.64
+    },
+    {
+      "predicate": "(visible T_PROC_030 s41)",
+      "source_window_idx": 71,
+      "elevation": 12.18
+    },
+    {
+      "predicate": "(visible T_PROC_048 s41)",
+      "source_window_idx": 72,
+      "elevation": 20.6
+    },
+    {
+      "predicate": "(visible T_PROC_050 s41)",
+      "source_window_idx": 73,
+      "elevation": 33.16
+    },
+    {
+      "predicate": "(visible T_PROC_061 s41)",
+      "source_window_idx": 74,
+      "elevation": 18.36
+    },
+    {
+      "predicate": "(visible T_PROC_072 s41)",
+      "source_window_idx": 75,
+      "elevation": 24.05
+    },
+    {
+      "predicate": "(visible T_PROC_086 s41)",
+      "source_window_idx": 76,
+      "elevation": 12.58
+    },
+    {
+      "predicate": "(visible T_PROC_015 s42)",
+      "source_window_idx": 77,
+      "elevation": 12.3
+    },
+    {
+      "predicate": "(visible T_PROC_026 s42)",
+      "source_window_idx": 78,
+      "elevation": 13.13
+    },
+    {
+      "predicate": "(visible T_PROC_030 s42)",
+      "source_window_idx": 79,
+      "elevation": 12.25
+    },
+    {
+      "predicate": "(visible T_PROC_048 s42)",
+      "source_window_idx": 80,
+      "elevation": 17.34
+    },
+    {
+      "predicate": "(visible T_PROC_050 s42)",
+      "source_window_idx": 81,
+      "elevation": 29.24
+    },
+    {
+      "predicate": "(visible T_PROC_061 s42)",
+      "source_window_idx": 82,
+      "elevation": 20.39
+    },
+    {
+      "predicate": "(visible T_PROC_072 s42)",
+      "source_window_idx": 83,
+      "elevation": 22.93
+    },
+    {
+      "predicate": "(visible T_PROC_086 s42)",
+      "source_window_idx": 84,
+      "elevation": 14.76
+    },
+    {
+      "predicate": "(visible T_PROC_015 s43)",
+      "source_window_idx": 85,
+      "elevation": 11.28
+    },
+    {
+      "predicate": "(visible T_PROC_026 s43)",
+      "source_window_idx": 86,
+      "elevation": 13.33
+    },
+    {
+      "predicate": "(visible T_PROC_030 s43)",
+      "source_window_idx": 87,
+      "elevation": 12.02
+    },
+    {
+      "predicate": "(visible T_PROC_048 s43)",
+      "source_window_idx": 88,
+      "elevation": 14.37
+    },
+    {
+      "predicate": "(visible T_PROC_050 s43)",
+      "source_window_idx": 89,
+      "elevation": 25.31
+    },
+    {
+      "predicate": "(visible T_PROC_061 s43)",
+      "source_window_idx": 90,
+      "elevation": 22.13
+    },
+    {
+      "predicate": "(visible T_PROC_072 s43)",
+      "source_window_idx": 91,
+      "elevation": 21.28
+    },
+    {
+      "predicate": "(visible T_PROC_086 s43)",
+      "source_window_idx": 92,
+      "elevation": 16.96
+    },
+    {
+      "predicate": "(visible T_PROC_015 s44)",
+      "source_window_idx": 93,
+      "elevation": 10.09
+    },
+    {
+      "predicate": "(visible T_PROC_026 s44)",
+      "source_window_idx": 94,
+      "elevation": 13.21
+    },
+    {
+      "predicate": "(visible T_PROC_030 s44)",
+      "source_window_idx": 95,
+      "elevation": 11.51
+    },
+    {
+      "predicate": "(visible T_PROC_048 s44)",
+      "source_window_idx": 96,
+      "elevation": 11.65
+    },
+    {
+      "predicate": "(visible T_PROC_050 s44)",
+      "source_window_idx": 97,
+      "elevation": 21.59
+    },
+    {
+      "predicate": "(visible T_PROC_061 s44)",
+      "source_window_idx": 98,
+      "elevation": 23.4
+    },
+    {
+      "predicate": "(visible T_PROC_072 s44)",
+      "source_window_idx": 99,
+      "elevation": 19.28
+    },
+    {
+      "predicate": "(visible T_PROC_086 s44)",
+      "source_window_idx": 100,
+      "elevation": 19.11
+    },
+    {
+      "predicate": "(visible T_PROC_026 s45)",
+      "source_window_idx": 101,
+      "elevation": 12.8
+    },
+    {
+      "predicate": "(visible T_PROC_030 s45)",
+      "source_window_idx": 102,
+      "elevation": 10.75
+    },
+    {
+      "predicate": "(visible T_PROC_050 s45)",
+      "source_window_idx": 103,
+      "elevation": 18.19
+    },
+    {
+      "predicate": "(visible T_PROC_061 s45)",
+      "source_window_idx": 104,
+      "elevation": 24.06
+    },
+    {
+      "predicate": "(visible T_PROC_072 s45)",
+      "source_window_idx": 105,
+      "elevation": 17.09
+    },
+    {
+      "predicate": "(visible T_PROC_086 s45)",
+      "source_window_idx": 106,
+      "elevation": 21.09
+    },
+    {
+      "predicate": "(visible T_PROC_026 s46)",
+      "source_window_idx": 107,
+      "elevation": 12.11
+    },
+    {
+      "predicate": "(visible T_PROC_050 s46)",
+      "source_window_idx": 108,
+      "elevation": 15.09
+    },
+    {
+      "predicate": "(visible T_PROC_061 s46)",
+      "source_window_idx": 109,
+      "elevation": 24.0
+    },
+    {
+      "predicate": "(visible T_PROC_063 s46)",
+      "source_window_idx": 110,
+      "elevation": 11.97
+    },
+    {
+      "predicate": "(visible T_PROC_072 s46)",
+      "source_window_idx": 111,
+      "elevation": 14.84
+    },
+    {
+      "predicate": "(visible T_PROC_086 s46)",
+      "source_window_idx": 112,
+      "elevation": 22.75
+    },
+    {
+      "predicate": "(visible T_PROC_026 s47)",
+      "source_window_idx": 113,
+      "elevation": 11.19
+    },
+    {
+      "predicate": "(visible T_PROC_050 s47)",
+      "source_window_idx": 114,
+      "elevation": 12.28
+    },
+    {
+      "predicate": "(visible T_PROC_061 s47)",
+      "source_window_idx": 115,
+      "elevation": 23.22
+    },
+    {
+      "predicate": "(visible T_PROC_063 s47)",
+      "source_window_idx": 116,
+      "elevation": 14.91
+    },
+    {
+      "predicate": "(visible T_PROC_072 s47)",
+      "source_window_idx": 117,
+      "elevation": 12.6
+    },
+    {
+      "predicate": "(visible T_PROC_086 s47)",
+      "source_window_idx": 118,
+      "elevation": 23.92
+    },
+    {
+      "predicate": "(visible T_PROC_026 s48)",
+      "source_window_idx": 119,
+      "elevation": 10.09
+    },
+    {
+      "predicate": "(visible T_PROC_061 s48)",
+      "source_window_idx": 120,
+      "elevation": 21.84
+    },
+    {
+      "predicate": "(visible T_PROC_063 s48)",
+      "source_window_idx": 121,
+      "elevation": 18.25
+    },
+    {
+      "predicate": "(visible T_PROC_072 s48)",
+      "source_window_idx": 122,
+      "elevation": 10.43
+    },
+    {
+      "predicate": "(visible T_PROC_086 s48)",
+      "source_window_idx": 123,
+      "elevation": 24.44
+    },
+    {
+      "predicate": "(visible T_PROC_061 s49)",
+      "source_window_idx": 124,
+      "elevation": 20.03
+    },
+    {
+      "predicate": "(visible T_PROC_063 s49)",
+      "source_window_idx": 125,
+      "elevation": 22.06
+    },
+    {
+      "predicate": "(visible T_PROC_086 s49)",
+      "source_window_idx": 126,
+      "elevation": 24.24
+    },
+    {
+      "predicate": "(visible T_PROC_061 s50)",
+      "source_window_idx": 127,
+      "elevation": 17.95
+    },
+    {
+      "predicate": "(visible T_PROC_063 s50)",
+      "source_window_idx": 128,
+      "elevation": 26.48
+    },
+    {
+      "predicate": "(visible T_PROC_086 s50)",
+      "source_window_idx": 129,
+      "elevation": 23.34
+    },
+    {
+      "predicate": "(visible T_PROC_041 s51)",
+      "source_window_idx": 130,
+      "elevation": 10.31
+    },
+    {
+      "predicate": "(visible T_PROC_061 s51)",
+      "source_window_idx": 131,
+      "elevation": 15.75
+    },
+    {
+      "predicate": "(visible T_PROC_063 s51)",
+      "source_window_idx": 132,
+      "elevation": 31.62
+    },
+    {
+      "predicate": "(visible T_PROC_086 s51)",
+      "source_window_idx": 133,
+      "elevation": 21.87
+    },
+    {
+      "predicate": "(visible T_PROC_041 s52)",
+      "source_window_idx": 134,
+      "elevation": 12.33
+    },
+    {
+      "predicate": "(visible T_PROC_061 s52)",
+      "source_window_idx": 135,
+      "elevation": 13.53
+    },
+    {
+      "predicate": "(visible T_PROC_063 s52)",
+      "source_window_idx": 136,
+      "elevation": 37.52
+    },
+    {
+      "predicate": "(visible T_PROC_086 s52)",
+      "source_window_idx": 137,
+      "elevation": 19.99
+    },
+    {
+      "predicate": "(visible T_PROC_041 s53)",
+      "source_window_idx": 138,
+      "elevation": 14.38
+    },
+    {
+      "predicate": "(visible T_PROC_061 s53)",
+      "source_window_idx": 139,
+      "elevation": 11.34
+    },
+    {
+      "predicate": "(visible T_PROC_063 s53)",
+      "source_window_idx": 140,
+      "elevation": 43.97
+    },
+    {
+      "predicate": "(visible T_PROC_086 s53)",
+      "source_window_idx": 141,
+      "elevation": 17.87
+    },
+    {
+      "predicate": "(visible T_PROC_041 s54)",
+      "source_window_idx": 142,
+      "elevation": 16.39
+    },
+    {
+      "predicate": "(visible T_PROC_063 s54)",
+      "source_window_idx": 143,
+      "elevation": 50.16
+    },
+    {
+      "predicate": "(visible T_PROC_086 s54)",
+      "source_window_idx": 144,
+      "elevation": 15.65
+    },
+    {
+      "predicate": "(visible T_PROC_041 s55)",
+      "source_window_idx": 145,
+      "elevation": 18.27
+    },
+    {
+      "predicate": "(visible T_PROC_063 s55)",
+      "source_window_idx": 146,
+      "elevation": 54.23
+    },
+    {
+      "predicate": "(visible T_PROC_086 s55)",
+      "source_window_idx": 147,
+      "elevation": 13.43
+    },
+    {
+      "predicate": "(visible T_PROC_041 s56)",
+      "source_window_idx": 148,
+      "elevation": 19.92
+    },
+    {
+      "predicate": "(visible T_PROC_063 s56)",
+      "source_window_idx": 149,
+      "elevation": 54.08
+    },
+    {
+      "predicate": "(visible T_PROC_086 s56)",
+      "source_window_idx": 150,
+      "elevation": 11.25
+    },
+    {
+      "predicate": "(visible T_PROC_041 s57)",
+      "source_window_idx": 151,
+      "elevation": 21.19
+    },
+    {
+      "predicate": "(visible T_PROC_063 s57)",
+      "source_window_idx": 152,
+      "elevation": 49.79
+    },
+    {
+      "predicate": "(visible T_PROC_041 s58)",
+      "source_window_idx": 153,
+      "elevation": 21.95
+    },
+    {
+      "predicate": "(visible T_PROC_063 s58)",
+      "source_window_idx": 154,
+      "elevation": 43.51
+    },
+    {
+      "predicate": "(visible T_PROC_041 s59)",
+      "source_window_idx": 155,
+      "elevation": 22.09
+    },
+    {
+      "predicate": "(visible T_PROC_063 s59)",
+      "source_window_idx": 156,
+      "elevation": 37.04
+    },
+    {
+      "predicate": "(visible T_PROC_041 s60)",
+      "source_window_idx": 157,
+      "elevation": 21.61
+    },
+    {
+      "predicate": "(visible T_PROC_063 s60)",
+      "source_window_idx": 158,
+      "elevation": 31.15
+    },
+    {
+      "predicate": "(visible T_PROC_041 s61)",
+      "source_window_idx": 159,
+      "elevation": 20.56
+    },
+    {
+      "predicate": "(visible T_PROC_063 s61)",
+      "source_window_idx": 160,
+      "elevation": 26.03
+    },
+    {
+      "predicate": "(visible T_PROC_041 s62)",
+      "source_window_idx": 161,
+      "elevation": 19.06
+    },
+    {
+      "predicate": "(visible T_PROC_063 s62)",
+      "source_window_idx": 162,
+      "elevation": 21.63
+    },
+    {
+      "predicate": "(visible T_PROC_041 s63)",
+      "source_window_idx": 163,
+      "elevation": 17.27
+    },
+    {
+      "predicate": "(visible T_PROC_063 s63)",
+      "source_window_idx": 164,
+      "elevation": 17.83
+    },
+    {
+      "predicate": "(visible T_PROC_041 s64)",
+      "source_window_idx": 165,
+      "elevation": 15.3
+    },
+    {
+      "predicate": "(visible T_PROC_063 s64)",
+      "source_window_idx": 166,
+      "elevation": 14.51
+    },
+    {
+      "predicate": "(visible T_PROC_041 s65)",
+      "source_window_idx": 167,
+      "elevation": 13.26
+    },
+    {
+      "predicate": "(visible T_PROC_063 s65)",
+      "source_window_idx": 168,
+      "elevation": 11.57
+    },
+    {
+      "predicate": "(visible T_PROC_041 s66)",
+      "source_window_idx": 169,
+      "elevation": 11.22
+    },
+    {
+      "predicate": "(visible T_PROC_053 s69)",
+      "source_window_idx": 170,
+      "elevation": 10.76
+    },
+    {
+      "predicate": "(visible T_PROC_053 s70)",
+      "source_window_idx": 171,
+      "elevation": 13.7
+    },
+    {
+      "predicate": "(visible T_PROC_053 s71)",
+      "source_window_idx": 172,
+      "elevation": 17.05
+    },
+    {
+      "predicate": "(visible T_PROC_032 s72)",
+      "source_window_idx": 173,
+      "elevation": 10.52
+    },
+    {
+      "predicate": "(visible T_PROC_053 s72)",
+      "source_window_idx": 174,
+      "elevation": 20.95
+    },
+    {
+      "predicate": "(visible T_PROC_032 s73)",
+      "source_window_idx": 175,
+      "elevation": 12.78
+    },
+    {
+      "predicate": "(visible T_PROC_053 s73)",
+      "source_window_idx": 176,
+      "elevation": 25.58
+    },
+    {
+      "predicate": "(visible T_PROC_032 s74)",
+      "source_window_idx": 177,
+      "elevation": 15.15
+    },
+    {
+      "predicate": "(visible T_PROC_053 s74)",
+      "source_window_idx": 178,
+      "elevation": 31.21
+    },
+    {
+      "predicate": "(visible T_PROC_032 s75)",
+      "source_window_idx": 179,
+      "elevation": 17.59
+    },
+    {
+      "predicate": "(visible T_PROC_036 s75)",
+      "source_window_idx": 180,
+      "elevation": 11.14
+    },
+    {
+      "predicate": "(visible T_PROC_053 s75)",
+      "source_window_idx": 181,
+      "elevation": 38.21
+    },
+    {
+      "predicate": "(visible T_PROC_032 s76)",
+      "source_window_idx": 182,
+      "elevation": 20.03
+    },
+    {
+      "predicate": "(visible T_PROC_036 s76)",
+      "source_window_idx": 183,
+      "elevation": 13.59
+    },
+    {
+      "predicate": "(visible T_PROC_053 s76)",
+      "source_window_idx": 184,
+      "elevation": 47.03
+    },
+    {
+      "predicate": "(visible T_PROC_032 s77)",
+      "source_window_idx": 185,
+      "elevation": 22.35
+    },
+    {
+      "predicate": "(visible T_PROC_036 s77)",
+      "source_window_idx": 186,
+      "elevation": 16.2
+    },
+    {
+      "predicate": "(visible T_PROC_053 s77)",
+      "source_window_idx": 187,
+      "elevation": 58.15
+    },
+    {
+      "predicate": "(visible T_PROC_032 s78)",
+      "source_window_idx": 188,
+      "elevation": 24.37
+    },
+    {
+      "predicate": "(visible T_PROC_036 s78)",
+      "source_window_idx": 189,
+      "elevation": 18.95
+    },
+    {
+      "predicate": "(visible T_PROC_053 s78)",
+      "source_window_idx": 190,
+      "elevation": 71.53
+    },
+    {
+      "predicate": "(visible T_PROC_032 s79)",
+      "source_window_idx": 191,
+      "elevation": 25.88
+    },
+    {
+      "predicate": "(visible T_PROC_036 s79)",
+      "source_window_idx": 192,
+      "elevation": 21.79
+    },
+    {
+      "predicate": "(visible T_PROC_053 s79)",
+      "source_window_idx": 193,
+      "elevation": 83.44
+    },
+    {
+      "predicate": "(visible T_PROC_032 s80)",
+      "source_window_idx": 194,
+      "elevation": 26.66
+    },
+    {
+      "predicate": "(visible T_PROC_036 s80)",
+      "source_window_idx": 195,
+      "elevation": 24.59
+    },
+    {
+      "predicate": "(visible T_PROC_040 s80)",
+      "source_window_idx": 196,
+      "elevation": 11.08
+    },
+    {
+      "predicate": "(visible T_PROC_053 s80)",
+      "source_window_idx": 197,
+      "elevation": 74.2
+    },
+    {
+      "predicate": "(visible T_PROC_032 s81)",
+      "source_window_idx": 198,
+      "elevation": 26.6
+    },
+    {
+      "predicate": "(visible T_PROC_036 s81)",
+      "source_window_idx": 199,
+      "elevation": 27.16
+    },
+    {
+      "predicate": "(visible T_PROC_040 s81)",
+      "source_window_idx": 200,
+      "elevation": 12.62
+    },
+    {
+      "predicate": "(visible T_PROC_053 s81)",
+      "source_window_idx": 201,
+      "elevation": 60.55
+    },
+    {
+      "predicate": "(visible T_PROC_091 s81)",
+      "source_window_idx": 202,
+      "elevation": 11.06
+    },
+    {
+      "predicate": "(visible T_PROC_032 s82)",
+      "source_window_idx": 203,
+      "elevation": 25.69
+    },
+    {
+      "predicate": "(visible T_PROC_036 s82)",
+      "source_window_idx": 204,
+      "elevation": 29.19
+    },
+    {
+      "predicate": "(visible T_PROC_040 s82)",
+      "source_window_idx": 205,
+      "elevation": 14.02
+    },
+    {
+      "predicate": "(visible T_PROC_053 s82)",
+      "source_window_idx": 206,
+      "elevation": 49.01
+    },
+    {
+      "predicate": "(visible T_PROC_091 s82)",
+      "source_window_idx": 207,
+      "elevation": 14.0
+    },
+    {
+      "predicate": "(visible T_PROC_032 s83)",
+      "source_window_idx": 208,
+      "elevation": 24.09
+    },
+    {
+      "predicate": "(visible T_PROC_036 s83)",
+      "source_window_idx": 209,
+      "elevation": 30.38
+    },
+    {
+      "predicate": "(visible T_PROC_040 s83)",
+      "source_window_idx": 210,
+      "elevation": 15.19
+    },
+    {
+      "predicate": "(visible T_PROC_053 s83)",
+      "source_window_idx": 211,
+      "elevation": 39.81
+    },
+    {
+      "predicate": "(visible T_PROC_091 s83)",
+      "source_window_idx": 212,
+      "elevation": 17.35
+    },
+    {
+      "predicate": "(visible T_PROC_032 s84)",
+      "source_window_idx": 213,
+      "elevation": 22.03
+    },
+    {
+      "predicate": "(visible T_PROC_036 s84)",
+      "source_window_idx": 214,
+      "elevation": 30.49
+    },
+    {
+      "predicate": "(visible T_PROC_040 s84)",
+      "source_window_idx": 215,
+      "elevation": 16.07
+    },
+    {
+      "predicate": "(visible T_PROC_053 s84)",
+      "source_window_idx": 216,
+      "elevation": 32.52
+    },
+    {
+      "predicate": "(visible T_PROC_091 s84)",
+      "source_window_idx": 217,
+      "elevation": 21.23
+    },
+    {
+      "predicate": "(visible T_PROC_032 s85)",
+      "source_window_idx": 218,
+      "elevation": 19.7
+    },
+    {
+      "predicate": "(visible T_PROC_036 s85)",
+      "source_window_idx": 219,
+      "elevation": 29.5
+    },
+    {
+      "predicate": "(visible T_PROC_040 s85)",
+      "source_window_idx": 220,
+      "elevation": 16.58
+    },
+    {
+      "predicate": "(visible T_PROC_053 s85)",
+      "source_window_idx": 221,
+      "elevation": 26.68
+    },
+    {
+      "predicate": "(visible T_PROC_091 s85)",
+      "source_window_idx": 222,
+      "elevation": 25.81
+    },
+    {
+      "predicate": "(visible T_PROC_032 s86)",
+      "source_window_idx": 223,
+      "elevation": 17.27
+    },
+    {
+      "predicate": "(visible T_PROC_036 s86)",
+      "source_window_idx": 224,
+      "elevation": 27.62
+    },
+    {
+      "predicate": "(visible T_PROC_040 s86)",
+      "source_window_idx": 225,
+      "elevation": 16.68
+    },
+    {
+      "predicate": "(visible T_PROC_053 s86)",
+      "source_window_idx": 226,
+      "elevation": 21.89
+    },
+    {
+      "predicate": "(visible T_PROC_091 s86)",
+      "source_window_idx": 227,
+      "elevation": 31.31
+    },
+    {
+      "predicate": "(visible T_PROC_032 s87)",
+      "source_window_idx": 228,
+      "elevation": 14.86
+    },
+    {
+      "predicate": "(visible T_PROC_036 s87)",
+      "source_window_idx": 229,
+      "elevation": 25.15
+    },
+    {
+      "predicate": "(visible T_PROC_040 s87)",
+      "source_window_idx": 230,
+      "elevation": 16.36
+    },
+    {
+      "predicate": "(visible T_PROC_053 s87)",
+      "source_window_idx": 231,
+      "elevation": 17.88
+    },
+    {
+      "predicate": "(visible T_PROC_091 s87)",
+      "source_window_idx": 232,
+      "elevation": 37.98
+    },
+    {
+      "predicate": "(visible T_PROC_032 s88)",
+      "source_window_idx": 233,
+      "elevation": 12.53
+    },
+    {
+      "predicate": "(visible T_PROC_036 s88)",
+      "source_window_idx": 234,
+      "elevation": 22.39
+    },
+    {
+      "predicate": "(visible T_PROC_040 s88)",
+      "source_window_idx": 235,
+      "elevation": 15.64
+    },
+    {
+      "predicate": "(visible T_PROC_053 s88)",
+      "source_window_idx": 236,
+      "elevation": 14.44
+    },
+    {
+      "predicate": "(visible T_PROC_091 s88)",
+      "source_window_idx": 237,
+      "elevation": 46.05
+    },
+    {
+      "predicate": "(visible T_PROC_032 s89)",
+      "source_window_idx": 238,
+      "elevation": 10.3
+    },
+    {
+      "predicate": "(visible T_PROC_036 s89)",
+      "source_window_idx": 239,
+      "elevation": 19.58
+    },
+    {
+      "predicate": "(visible T_PROC_040 s89)",
+      "source_window_idx": 240,
+      "elevation": 14.59
+    },
+    {
+      "predicate": "(visible T_PROC_053 s89)",
+      "source_window_idx": 241,
+      "elevation": 11.44
+    },
+    {
+      "predicate": "(visible T_PROC_091 s89)",
+      "source_window_idx": 242,
+      "elevation": 55.38
+    },
+    {
+      "predicate": "(visible T_PROC_036 s90)",
+      "source_window_idx": 243,
+      "elevation": 16.82
+    },
+    {
+      "predicate": "(visible T_PROC_040 s90)",
+      "source_window_idx": 244,
+      "elevation": 13.29
+    },
+    {
+      "predicate": "(visible T_PROC_091 s90)",
+      "source_window_idx": 245,
+      "elevation": 64.43
+    },
+    {
+      "predicate": "(visible T_PROC_036 s91)",
+      "source_window_idx": 246,
+      "elevation": 14.21
+    },
+    {
+      "predicate": "(visible T_PROC_040 s91)",
+      "source_window_idx": 247,
+      "elevation": 11.81
+    },
+    {
+      "predicate": "(visible T_PROC_091 s91)",
+      "source_window_idx": 248,
+      "elevation": 68.31
+    },
+    {
+      "predicate": "(visible T_PROC_036 s92)",
+      "source_window_idx": 249,
+      "elevation": 11.75
+    },
+    {
+      "predicate": "(visible T_PROC_040 s92)",
+      "source_window_idx": 250,
+      "elevation": 10.23
+    },
+    {
+      "predicate": "(visible T_PROC_091 s92)",
+      "source_window_idx": 251,
+      "elevation": 63.15
+    },
+    {
+      "predicate": "(visible T_PROC_091 s93)",
+      "source_window_idx": 252,
+      "elevation": 53.87
+    },
+    {
+      "predicate": "(visible T_PROC_091 s94)",
+      "source_window_idx": 253,
+      "elevation": 44.73
+    },
+    {
+      "predicate": "(visible T_PROC_091 s95)",
+      "source_window_idx": 254,
+      "elevation": 36.92
+    },
+    {
+      "predicate": "(visible T_PROC_091 s96)",
+      "source_window_idx": 255,
+      "elevation": 30.48
+    },
+    {
+      "predicate": "(visible T_PROC_091 s97)",
+      "source_window_idx": 256,
+      "elevation": 25.17
+    },
+    {
+      "predicate": "(visible T_PROC_091 s98)",
+      "source_window_idx": 257,
+      "elevation": 20.73
+    },
+    {
+      "predicate": "(visible T_PROC_091 s99)",
+      "source_window_idx": 258,
+      "elevation": 16.95
+    }
+  ]
+}

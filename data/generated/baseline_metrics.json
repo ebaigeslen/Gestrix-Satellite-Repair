@@ -1,0 +1,19 @@
+[
+  {
+    "instance": "problem_S1_Sparse.pddl",
+    "status": "SOLVED",
+    "time": 0.36075615882873535,
+    "length": 28,
+    "plan_path": "data\\plans\\plan_problem_S1_Sparse.txt"
+  },
+  {
+    "instance": "problem_S2_Dense.pddl",
+    "status": "FAILED",
+    "time": 5.529666423797607,
+    "error": "UNSOLVABLE_INCOMPLETELY"
+  },
+  {
+    "instance": "problem_S3_Constrained.pddl",
+    "status": "SKIPPED_STRESS_TEST"
+  }
+]
